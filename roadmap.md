@@ -1,0 +1,4 @@
+- [ ] Centralize supplied school copy, contacts, links, class facts, and photography.
+- [ ] Build the Home page, class finder, shared header/footer, and WhatsApp campus choice.
+- [ ] Build Admissions with campus-aware class options and preview-only validated form submission.
+- [ ] Validate page metadata, tests, and layouts at 390px, 768px, and 1440px; check current diagnostics.

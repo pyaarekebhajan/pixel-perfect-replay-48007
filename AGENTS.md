@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Britti site structure
+- Keep school-specific copy, contacts, class facts, and asset-pointer imports centralized in `src/content/site.ts`, with reusable shared site elements in `src/components/britti/`, so school updates stay consistent.
